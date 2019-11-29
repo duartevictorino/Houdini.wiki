@@ -25,3 +25,12 @@ color = hou.Color([1,0,0])
 for node in nodes:
     node.setColor(color)
 ```
+
+
+##### Check Environment Path
+
+```
+import os
+for i in os.environ["PATH"].split(":"):
+    print i
+```
