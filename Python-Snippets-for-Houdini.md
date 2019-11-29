@@ -50,4 +50,11 @@ if name[0] == 0 and len(name[1].replace(" ", "")):
     print "DONE!"
 ```
 
+##### Get the path to the current network location
+
+```
+local = hou.ui.paneTabOfType(hou.paneTabType.NetworkEditor)
+localP = local.currentNode().path()
+print localP
+```
 
