@@ -4,5 +4,5 @@
 * [User manual][usermanual]
 
 [home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/PythonforHoudini
+[python for houdini]: https://github.com/myproject/wiki/PythonforHoudini
 [usermanual]: https://github.com/myproject/wiki/User-manual
