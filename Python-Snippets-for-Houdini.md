@@ -58,3 +58,15 @@ localP = local.currentNode().path()
 print localP
 ```
 
+##### Find child nodes
+
+```
+import hou nodes = hou.selectedNodes()
+
+for node in nodes: 
+    #print (node,"\n")
+    for child in node.children():
+        print child
+```
+
+
