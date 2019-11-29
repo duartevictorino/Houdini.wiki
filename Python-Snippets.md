@@ -1,4 +1,4 @@
-##### Lock Transforms on Selected Nodes
+##### Lock transforms on selected nodes
 
 ```
 for node in hou.selectedNodes():
@@ -16,7 +16,7 @@ print node.name(), "Locked!"
 ```
 
 
-##### Change Selected Nodes to a red colour
+##### Change selected nodes to a red colour
 
 ```
 nodes = hou.selectedNodes()
@@ -34,3 +34,20 @@ import os
 for i in os.environ["PATH"].split(":"):
     print i
 ```
+
+
+##### Look for a specific name in all nodes in houdini
+
+```
+name = hou.ui.readInput("Type Name", buttons=('OK',"Cancel",))
+
+if name[0] == 0 and len(name[1].replace(" ", "")):
+    print "START..."
+    for each in hou.node("/obj/").allSubChildren():
+        if name[1] in each.name():
+        print each.path()
+
+    print "DONE!"
+```
+
+
