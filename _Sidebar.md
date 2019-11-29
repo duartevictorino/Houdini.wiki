@@ -1,6 +1,6 @@
 # My menu
 * [Home][home]
-* [Technical documentation][techdocs]
+* [Python for Houdini][python for houdini]
 * [User manual][usermanual]
 
 [home]: https://github.com/myproject/wiki/Home
