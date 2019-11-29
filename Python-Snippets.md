@@ -1,4 +1,4 @@
-#### Lock Transforms on Selected Nodes
+##### Lock Transforms on Selected Nodes
 
 ```for node in hou.selectedNodes():
     node.parm("tx").lock(True)
