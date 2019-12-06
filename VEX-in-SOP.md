@@ -1,6 +1,9 @@
 ##### QUICK VEX SNIPPETS
 
 ```
+//OUT OF OBJECT
+//
+
 int type;
 
 type = chi("type");
