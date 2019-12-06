@@ -2,10 +2,12 @@
 
 ```
 //OUT OF OBJECT
-//
 
 int type;
 
+//CREATE A INT PARAMETER WITH A MENU
+//0 GEOMETRY
+//1 SDF
 type = chi("type");
 
 if (type == 0){
@@ -37,5 +39,20 @@ if (type == 1){
     }
 }
 ```
+
+```
+//FOR LOOP TRAIL
+
+vector dir = normalize(v@v);
+vector pos = @P;
+int count = chi("count");
+
+for (int i=0;i<count;i++){
+    pos += dir * chf("gap");
+    int npt = addpoint(0,@ptnum);
+    setpointattrib(0,"P",npt,pos,"set");
+}
+```
+
 
 
