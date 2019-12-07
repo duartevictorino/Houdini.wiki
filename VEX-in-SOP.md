@@ -55,4 +55,20 @@ for (int i=0;i<count;i++){
 ```
 
 
+```
+//PC DENSITY
+int nrpts[],maxpts,use_vis;
+float rad;
 
+rad = chf("search_radius");
+maxpts = chi("max_points");
+use_vis = chi("visualize"); //toggle
+
+nrpts = pcfind(0,"P",@P,rad,maxpts);
+
+@pc_density = len(nrpts)/float(maxpts);
+
+if (use_vis == 1){
+    @Cd = chramp("density",@pc_density);
+}
+```
