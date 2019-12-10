@@ -73,3 +73,31 @@ if (use_vis == 1){
     @Cd = chramp("density",@pc_density);
 }
 ```
+
+
+```
+//PSCALE SETUP FOR EXPLOSIONS
+
+float r1 = fit01(pow(rand(@id+369),10),0.2,2);
+
+float u = @curveu;
+float ramp = chramp("uRamp", u);
+
+f@age_mask = 1 - abs(@nage);
+float age_ramp = chramp("age_ramp", @age_mask);
+
+
+float fields_age_ramp = chramp("fields_age_ramp", @age_mask);
+
+@pscale = ramp + 0.2;
+@pscale *= age_ramp * r1;
+@pscale *= chf("pscaleMult");
+
+@fuel = 1 - fields_age_ramp;
+@temperature = 1 - fields_age_ramp;
+
+
+@Cd = set(@pscale,0,0);
+
+addvariablename(0,"pscale", "PSCALE");
+```
