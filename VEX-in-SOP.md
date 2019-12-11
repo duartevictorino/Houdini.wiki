@@ -1,13 +1,13 @@
 ##### QUICK VEX SNIPPETS
 
 ```
-//OUT OF OBJECT
+// OUT OF OBJECT
 
 int type;
 
-//CREATE A INT PARAMETER WITH A MENU
-//0 GEOMETRY
-//1 SDF
+// CREATE A INT PARAMETER WITH A MENU
+// 0 GEOMETRY
+// 1 SDF
 type = chi("type");
 
 if (type == 0){
@@ -41,7 +41,7 @@ if (type == 1){
 ```
 
 ```
-//FOR LOOP TRAIL
+// FOR LOOP TRAIL
 
 vector dir = normalize(v@v);
 vector pos = @P;
@@ -56,7 +56,7 @@ for (int i=0;i<count;i++){
 
 
 ```
-//PC DENSITY
+// PC DENSITY
 
 int nrpts[],maxpts,use_vis;
 float rad;
@@ -76,7 +76,7 @@ if (use_vis == 1){
 
 
 ```
-//PSCALE SETUP
+// PSCALE SETUP
 
 float r1 = fit01(pow(rand(@id+369),10),0.2,2);
 
@@ -103,7 +103,7 @@ addvariablename(0,"pscale", "PSCALE");
 ```
 
 ```
-//TRANSFORM STATIC GEOMETRY TO ITS ANIMATED LOCATION
+// TRANSFORM STATIC GEOMETRY TO ITS ANIMATED LOCATION
 
 // Input0 - Static geometry, packed as single point
 // Input1 - Animated geometry, select one piece to use its transforms
@@ -115,9 +115,9 @@ tm = primintrinsic(1,'packedfulltransform',0);
 // To get the rotation you need matrix3
 setprimintrinsic(0,'transform',0,matrix3(tm),'set');
 
-//Set the transform
+// Set the transform
 setpointattrib(0,'P',0,vector(cracktransform(0,0,0,0,tm)),'set');
 
-//cracktransform gets us the transform 
+// cracktransform gets us the transform 
 
 ```
