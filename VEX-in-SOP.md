@@ -121,3 +121,36 @@ setpointattrib(0,'P',0,vector(cracktransform(0,0,0,0,tm)),'set');
 // cracktransform gets us the transform 
 
 ```
+
+
+```
+// CUSTOM SPIKE VELOCITY
+
+vector cen = getbbox_center(0);
+
+f@distance = fit(distance(@P, cen), chf("max_distance"), chf("min_distance"), 0.25, 1);
+@distance = chramp("distance_ramp", @distance);
+
+@Cd = @distance;
+
+
+vector dir = normalize(chv("direction"));
+float speed = chf("speed");
+
+v@v = dir * speed;
+v@v *= @distance;
+
+float ang;
+vector axis;
+matrix3 rtm;
+
+ang = radians(-25);
+axis = normalize({0,0,1});
+rtm = ident();
+rotate(rtm,ang,axis);
+
+@P -= cen; 
+@P *= rtm;
+@P += cen;
+v@v *= rtm;
+```
