@@ -76,7 +76,7 @@ if (use_vis == 1){
 
 
 ```
-//PSCALE SETUP FOR EXPLOSIONS
+//PSCALE SETUP
 
 float r1 = fit01(pow(rand(@id+369),10),0.2,2);
 
@@ -100,4 +100,24 @@ float fields_age_ramp = chramp("fields_age_ramp", @age_mask);
 @Cd = set(@pscale,0,0);
 
 addvariablename(0,"pscale", "PSCALE");
+```
+
+```
+//TRANSFORM STATIC GEOMETRY TO ITS ANIMATED LOCATION
+
+// Input0 - Static geometry, packed as single point
+// Input1 - Animated geometry, select one piece to use its transforms
+
+matrix tm;
+tm = primintrinsic(1,'packedfulltransform',0);
+
+// Set the rotation
+// To get the rotation you need matrix3
+setprimintrinsic(0,'transform',0,matrix3(tm),'set');
+
+//Set the transform
+setpointattrib(0,'P',0,vector(cracktransform(0,0,0,0,tm)),'set');
+
+//cracktransform gets us the transform 
+
 ```
