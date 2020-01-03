@@ -154,3 +154,9 @@ rotate(rtm,ang,axis);
 @P += cen;
 v@v *= rtm;
 ```
+
+```
+// RANDOM N
+@N = set(0,0,1);
+@N += sample_sphere_cone(chv("direction"),ch("angle"),rand(@ptnum));
+```
