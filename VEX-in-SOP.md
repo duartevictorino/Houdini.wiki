@@ -160,3 +160,14 @@ v@v *= rtm;
 @N = set(0,0,1);
 @N += sample_sphere_cone(chv("direction"),ch("angle"),rand(@ptnum));
 ```
+
+```
+// INSTANCE PATH
+
+i@selectionPiece = int(rand(@id + 123) * chi("number_of_pieces"));
+
+string path = split(chs("file_path"),".")[0];
+
+s@instancepath = sprintf("%d.000%d.bgeo.sc",path,i@selectionPiece);
+```
+
