@@ -171,3 +171,16 @@ string path = split(chs("file_path"),".")[0];
 s@instancepath = sprintf("%d.000%d.bgeo.sc",path,i@selectionPiece);
 ```
 
+```
+//VELOCITIES WRAP AROUND OBJECT
+//N and v necessary
+
+vector cross1 = normalize(cross(@v,@N));
+vector cross2 = normalize(cross(cross1,@N));
+
+float dt = dot(normalize(@v),@N);
+
+float speed = length(@v);
+@v = cross2 * (speed * 0.1) * fit(dt,-0.1,0.75,0,1);
+```
+
