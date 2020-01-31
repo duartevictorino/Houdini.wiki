@@ -184,3 +184,13 @@ float speed = length(@v);
 @v = cross2 * (speed * 0.1) * fit(dt,-0.1,0.75,0,1);
 ```
 
+```
+//CRACK TRANSFORM
+vector t,r,s;
+cracktransform(0,0,0,primintrinsic(0,'packedfulltransform',@elemnum),t,r,s);
+
+v@tm_trans = t;
+v@tm_rot = r;
+v@tm_sca = s;
+```
+
