@@ -70,3 +70,7 @@ for node in nodes:
 ```
 
 
+#### Basic display message UI with custom icon
+
+```
+hou.ui.displayMessage("Your Message", severity=hou.severityType.ImportantMessage)
