@@ -69,8 +69,8 @@ for node in nodes:
         print child
 ```
 
-
-#### Basic display message UI with custom icon
+##### Basic display message UI with custom icon
 
 ```
 hou.ui.displayMessage("Your Message", severity=hou.severityType.ImportantMessage)
+```
