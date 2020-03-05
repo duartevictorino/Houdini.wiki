@@ -74,3 +74,9 @@ for node in nodes:
 ```
 hou.ui.displayMessage("Your Message", severity=hou.severityType.ImportantMessage)
 ```
+
+#### Get the Network Editor Tab
+
+```
+hou.ui.paneTabOfType(hou.paneTabType.NetworkEditor)
+```
