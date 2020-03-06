@@ -194,3 +194,18 @@ v@tm_rot = r;
 v@tm_sca = s;
 ```
 
+```
+//
+float speed = length(@v);
+vector downv = set(0,-1,0);
+downv *= speed;
+@v *= 0.125;
+@v += downv;
+
+vector cp = point(1,"P",0);
+vector cv = @P - cp;
+float cvlen = length(cv);
+vector ncv = cv / cvlen;
+ncv *= ch("bias2center");
+@v += ncv;
+@v *= fit(cvlen, 0, 10, 0.1,1);
