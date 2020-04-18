@@ -5,6 +5,6 @@
 * [Python Snippets for Houdini][python snippets for houdini]
 
 [home]: hhttps://github.com/duartevictorino/Houdini/wiki/Home
-[vex]: https://github.com/duartevictorino/Houdini/wiki/VEX-in-SOP
+[vex]: https://github.com/duartevictorino/Houdini/wiki/VEX-Snippets
 [python for houdini]: https://github.com/duartevictorino/Houdini/wiki/Python-for-Houdini
 [python snippets for houdini]: https://github.com/duartevictorino/Houdini/wiki/Python-Snippets-for-Houdini
